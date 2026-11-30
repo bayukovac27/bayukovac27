@@ -1,16 +1,38 @@
-## Hi there 👋
+## Welcome to my corner of GitHub — I'm bayukovac27 👋
 
-<!--
-**bayukovac27/bayukovac27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Writing modular backend services and self-contained microservices. Based in Barcelona.
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td valign="top" width="58%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🛠️ Building micro-SaaS experiments and CLI helpers
+- 📚 Learning in public with small, reproducible repos
+- ⚡ Fun fact: dark mode and mechanical keyboards always
+- ✨ Keeping dependencies lean and builds under 10s
+
+![TAILWIND](https://img.shields.io/badge/TAILWIND-10b981?style=for-the-badge) ![POSTCSS](https://img.shields.io/badge/POSTCSS-10b981?style=for-the-badge) ![ALPINE](https://img.shields.io/badge/ALPINE-10b981?style=for-the-badge) ![HTML/CSS](https://img.shields.io/badge/HTML/CSS-10b981?style=for-the-badge)
+
+</td>
+<td valign="top" width="42%">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bayukovac27&theme=vue" alt="bayukovac27 GitHub stats" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bayukovac27&theme=vue" alt="Contribution graph" />
+
+</td>
+</tr>
+</table>
+
+<img width="420" src="https://streak-stats.demolab.com/?user=bayukovac27&theme=vue-dark&hide_border=true&background=0D1117&ring=10b981&fire=10b981&currStreakLabel=10b981" alt="bayukovac27 streak" />
+
+#### Currently
+
+- 🐳 trimming container images down to the essentials
+- 🚲 evening rides when the CI pipeline is green
+- 📥 clearing out the weekend reading queue
+
+---
+
+![Followers](https://img.shields.io/github/followers/bayukovac27?style=flat-square&logo=github&label=Followers&color=181717) [![GitHub](https://img.shields.io/badge/GITHUB-%40BAYUKOVAC27-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bayukovac27)
+
+<sub>No roadmap, just whatever I needed that week.</sub>
